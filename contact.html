@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | Luxe Events</title>
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">LUXE<span style="color:white">EVENTS</span></a>
+            <input type="checkbox" id="menu-toggle">
+            <label for="menu-toggle" class="menu-icon d-lg-none"><i class="fas fa-bars"></i></label>
+            <div class="custom-mobile-menu d-lg-block">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about.html">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="services.html">Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link" href="events.html">Events</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="contact.html">Contact</a></li>
+                    <li class="nav-item ms-lg-3"><a href="contact.html" class="btn btn-primary">Book Now</a></li>
+                </ul>
+            </div>
+            <div class="collapse navbar-collapse d-none d-lg-block"></div>
+        </div>
+    </nav>
+
+    <header class="hero"
+        style="height: 60vh; background-image: linear-gradient(rgba(26, 11, 46, 0.8), rgba(26, 11, 46, 0.8)), url('https://images.unsplash.com/photo-1486312338219-ce68d2c6f44d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 hero-content">
+                    <h1>Get In Touch</h1>
+                    <p>Let's plan your next big event</p>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <section class="section-padding">
+        <div class="container">
+            <div class="row g-5">
+                <div class="col-lg-6">
+                    <div class="section-title text-start">
+                        <h2>Send us a Message</h2>
+                        <p class="text-muted mt-2">We'd love to hear from you.</p>
+                    </div>
+                    <form id="contactForm"> 
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="name" placeholder="Your Name" required>
+                                    <label for="name">Your Name</label>
+                                </div>
+                                <small class="text-danger d-block mt-1" id="nameError"></small>
+                            </div>
+                            <div class="col-md-6">
+                                <div class="form-floating">
+                                    <input type="email" class="form-control" id="email" placeholder="Your Email"
+                                        required>
+                                    <label for="email">Your Email</label>
+                                </div>
+                                <small class="text-danger d-block mt-1" id="emailError"></small>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <input type="text" class="form-control" id="subject" placeholder="Subject">
+                                    <label for="subject">Subject</label>
+                                </div>
+                                <small class="text-danger d-block mt-1" id="subjectError"></small>
+                            </div>
+                            <div class="col-12">
+                                <div class="form-floating">
+                                    <textarea class="form-control" placeholder="Leave a message here" id="message"
+                                        style="height: 150px" required></textarea>
+                                    <label for="message">Message</label>
+                                </div>
+                                <small class="text-danger d-block mt-1" id="messageError"></small>
+                            </div>
+                            <div class="col-12">
+                                <button class="btn btn-primary w-100 py-3" type="submit">Send Message</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="col-lg-6">
+                    <div class="section-title text-start">
+                        <h2>Contact Info</h2>
+                        <p class="text-muted mt-2">Visit us or give us a call.</p>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="bg-primary text-white p-3 rounded-circle me-3">
+                            <i class="fas fa-map-marker-alt fa-2x"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Our Office</h5>
+                            <p class="text-muted mb-0">Lovely Professional University,<br>Jalandhar-Delhi G.T. Road,
+                                Phagwara, Punjab (India) - 144411</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="bg-primary text-white p-3 rounded-circle me-3">
+                            <i class="fas fa-phone fa-2x"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Phone Number</h5>
+                            <p class="text-muted mb-0">+91 98765 43210<br>Mon - Fri, 9am - 6pm</p>
+                        </div>
+                    </div>
+                    <div class="d-flex align-items-center mb-4">
+                        <div class="bg-primary text-white p-3 rounded-circle me-3">
+                            <i class="fas fa-envelope fa-2x"></i>
+                        </div>
+                        <div>
+                            <h5 class="fw-bold mb-1">Email Address</h5>
+                            <p class="text-muted mb-0">hello@luxeevents.com<br>support@luxeevents.com</p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5">
+                        <iframe
+                            src="https://maps.google.com/maps?q=Lovely%20Professional%20University%20Phagwara&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                            width="100%" height="250" style="border:0; border-radius: 10px;" allowfullscreen=""
+                            loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container text-center text-white-50">
+            <p>&copy; 2026 Luxe Events. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <script>
+        // Get form and input elements
+        const form = document.getElementById('contactForm');
+        const nameInput = document.getElementById('name');
+        const emailInput = document.getElementById('email');
+        const subjectInput = document.getElementById('subject');
+        const messageInput = document.getElementById('message');
+
+        // Get error message elements
+        const nameError = document.getElementById('nameError');
+        const emailError = document.getElementById('emailError');
+        const subjectError = document.getElementById('subjectError');
+        const messageError = document.getElementById('messageError');
+
+        // Validation functions
+        function validateName(name) {
+            if (name.trim() === '') {
+                nameError.textContent = 'Name is required';
+                nameInput.classList.add('is-invalid');
+                return false;
+            } else if (name.trim().length < 3) {
+                nameError.textContent = 'Name must be at least 3 characters long';
+                nameInput.classList.add('is-invalid');
+                return false;
+            } else {
+                nameError.textContent = '';
+                nameInput.classList.remove('is-invalid');
+                return true;
+            }
+        }
+
+        function validateEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            if (email.trim() === '') {
+                emailError.textContent = 'Email is required';
+                emailInput.classList.add('is-invalid');
+                return false;
+            } else if (!emailRegex.test(email)) {
+                emailError.textContent = 'Please enter a valid email address';
+                emailInput.classList.add('is-invalid');
+                return false;
+            } else {
+                emailError.textContent = '';
+                emailInput.classList.remove('is-invalid');
+                return true;
+            }
+        }
+
+        function validateSubject(subject) {
+            if (subject.trim().length > 0 && subject.trim().length < 3) {
+                subjectError.textContent = 'Subject must be at least 3 characters long';
+                subjectInput.classList.add('is-invalid');
+                return false;
+            } else {
+                subjectError.textContent = '';
+                subjectInput.classList.remove('is-invalid');
+                return true;
+            }
+        }
+
+        function validateMessage(message) {
+            if (message.trim() === '') {
+                messageError.textContent = 'Message is required';
+                messageInput.classList.add('is-invalid');
+                return false;
+            } else if (message.trim().length < 10) {
+                messageError.textContent = 'Message must be at least 10 characters long';
+                messageInput.classList.add('is-invalid');
+                return false;
+            } else {
+                messageError.textContent = '';
+                messageInput.classList.remove('is-invalid');
+                return true;
+            }
+        }
+
+        // Real-time validation on input
+        nameInput.addEventListener('blur', function() {
+            validateName(this.value);
+        });
+
+        emailInput.addEventListener('blur', function() {
+            validateEmail(this.value);
+        });
+
+        subjectInput.addEventListener('blur', function() {
+            validateSubject(this.value);
+        });
+
+        messageInput.addEventListener('blur', function() {
+            validateMessage(this.value);
+        });
+
+        // Form submission validation
+        form.addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            // Validate all fields
+            const isNameValid = validateName(nameInput.value);
+            const isEmailValid = validateEmail(emailInput.value);
+            const isSubjectValid = validateSubject(subjectInput.value);
+            const isMessageValid = validateMessage(messageInput.value);
+
+            // If all fields are valid, submit the form
+            if (isNameValid && isEmailValid && isSubjectValid && isMessageValid) {
+                alert('Form submitted successfully! Thank you for contacting us.');
+                // In a real scenario, you would send the form data to a server
+                form.reset();
+                // Clear error messages
+                nameError.textContent = '';
+                emailError.textContent = '';
+                subjectError.textContent = '';
+                messageError.textContent = '';
+                // Remove invalid classes
+                nameInput.classList.remove('is-invalid');
+                emailInput.classList.remove('is-invalid');
+                subjectInput.classList.remove('is-invalid');
+                messageInput.classList.remove('is-invalid');
+            }
+        });
+    </script>
+
+</body>
+
+</html>
